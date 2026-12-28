@@ -1,0 +1,44 @@
+/* Omni brand colors, taken from the logo */
+:root {
+  --omni-lime: #beff3f;
+  --omni-dark: #2a2a2a;
+}
+
+.omni-hero {
+  padding: 2rem 0 2.5rem;
+  text-align: center;
+}
+
+.omni-hero__logo {
+  border-radius: 1.4rem;
+}
+
+.md-typeset .omni-hero h1 {
+  margin: 1rem 0 0.5rem;
+  font-weight: 700;
+}
+
+.md-typeset .omni-hero__tagline {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.md-typeset .omni-hero .md-button {
+  margin: 0.25rem;
+}
+
+.md-typeset .omni-hero .md-button--primary,
+.md-typeset .omni-hero .md-button--primary:is(:hover, :focus) {
+  border-color: var(--omni-lime);
+  background-color: var(--omni-lime);
+  color: var(--omni-dark);
+}
+
+.md-header__button.md-logo img {
+  border-radius: 0.25rem;
+}
+
+/* The invisible permalink would push the centered title off-center */
+.md-typeset .omni-hero h1 .headerlink {
+  display: none;
+}
