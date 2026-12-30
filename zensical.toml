@@ -12,6 +12,13 @@ site_name = "Documentation"
 
 nav = [
   { "Introduction" = "introduction.md" },
+  { "Roadmap" = [
+    "roadmap/index.md",
+    "roadmap/training.md",
+    "roadmap/tracking.md",
+    "roadmap/recipes.md",
+    "roadmap/app.md",
+  ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
@@ -33,7 +40,7 @@ features = [
   "content.tabs.link",
   "content.tooltips",
   # "header.autohide",
-  # "navigation.expand",
+  "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
   "navigation.instant",
@@ -41,7 +48,7 @@ features = [
   # "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",
-  "navigation.sections",
+  # "navigation.sections",
   # "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",

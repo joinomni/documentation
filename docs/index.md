@@ -32,7 +32,7 @@ Everything you need to know about Omni, in one place.
 
     [Start reading :lucide-arrow-right:](introduction.md)
 
--   :lucide-message-circle-question:{ .lg .middle } **Feedback**
+-   :lucide-layout-grid:{ .lg .middle } **Roadmap**
 
     ---
 
