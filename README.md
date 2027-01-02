@@ -1,18 +1,22 @@
-<img src="docs/assets/images/omni.png" alt="Omni logo" width="96">
+<div align="center">
+	<img height="100" src="docs/assets/images/omni.png" alt="Omni logo" />
+	<h1>Omni Documentation</h1>
+	<img src=".github/docs/divider.png" alt="" />
+</div>
 
-# Omni Documentation
+The documentation of Omni, an open-source fitness and nutrition tracker. Read it at [joinomni.github.io/documentation](https://joinomni.github.io/documentation/).
 
-[![Documentation](https://github.com/joinomni/documentation/actions/workflows/docs.yml/badge.svg)](https://github.com/joinomni/documentation/actions/workflows/docs.yml)
+## 🚀 Getting Started
 
-📖 **[Read the docs](https://joinomni.github.io/documentation/)**
+Built with [Zensical](https://zensical.org). Requires Python 3.
 
-## Local development
-
-Built with [Zensical](https://zensical.org).
-
-```sh
-pip install zensical
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 zensical serve
 ```
 
-Every push to `main` builds and deploys the site to GitHub Pages.
+The pages are in `docs/`. A new page also has to be added to `nav` in `zensical.toml`.
+
+Every push to `main` publishes the site on GitHub Pages.
